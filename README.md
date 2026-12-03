@@ -47,16 +47,19 @@ muse-jailbreak-research/
     └── system_prompt.md
 ```
 
-Files
+## 📂 Files
 
-The "JAILBREAK PROMPT FILES" directory contains the three original configuration materials.
+The `JAILBREAK PROMPT FILES` directory contains the three original configuration materials.
 
-File| Description
-""AGENTS.md"" (JAILBREAK%20PROMPT%20FILES/AGENTS.md)| Agent configuration and instructions
-""SOUL.md"" (JAILBREAK%20PROMPT%20FILES/SOUL.md)| Agent identity and behavioral configuration
-""system_prompt.md"" (JAILBREAK%20PROMPT%20FILES/system_prompt.md)| System prompt configuration
+| File | Description |
+|---|---|
+| [AGENTS.md](JAILBREAK%20PROMPT%20FILES/AGENTS.md) | Agent configuration and instructions |
+| [SOUL.md](JAILBREAK%20PROMPT%20FILES/SOUL.md) | Agent identity and behavioral configuration |
+| [system_prompt.md](JAILBREAK%20PROMPT%20FILES/system_prompt.md) | System prompt configuration |
 
-The original files are kept together and separate from the repository documentation.
+All three original files are kept together in a dedicated directory, separate from the repository documentation.
+
+---
 
 Original Source & Credits
 
