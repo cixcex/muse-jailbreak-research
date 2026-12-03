@@ -1,35 +1,38 @@
-MUSE — Jailbreak & Agent Configuration Research
+MUSE — Jailbreak & Agent Configuration
 
 <p align="center">
-  <img src="https://img.shields.io/badge/PROJECT-AI%20SECURITY%20RESEARCH-7C3AED?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/FOCUS-LLM%20JAILBREAK-2563EB?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/AI-AGENT%20CONFIGURATION-8B5CF6?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/LLM-PROMPT%20COLLECTION-2563EB?style=for-the-badge" />
   <img src="https://img.shields.io/badge/STATUS-EXPERIMENTAL-F59E0B?style=for-the-badge" />
 </p><p align="center">
-  <strong>Exploring AI Agent Configurations, Prompt Architecture & Model Behavior.</strong>
+  <strong>Exploring Muse Agent Configurations & Prompt Architecture.</strong>
 </p><p align="center">
   <a href="#overview">Overview</a> •
-  <a href="#repository-structure">Structure</a> •
-  <a href="#research-objectives">Research</a> •
+  <a href="#files">Files</a> •
   <a href="#original-source--credits">Credits</a> •
   <a href="#disclaimer">Disclaimer</a>
 </p>---
 
 Overview
 
-MUSE Jailbreak Research is an independent educational research project exploring AI agent configuration systems, instruction hierarchy, prompt engineering, behavioral customization, and model-level safety mechanisms.
+MUSE Jailbreak & Agent Configuration is an independent collection of configuration materials associated with the Muse agent environment.
 
-This repository organizes three configuration files associated with the Muse agent environment.
+This repository organizes three configuration files:
 
-The project aims to provide a structured place for studying how agent instructions are organized, how configuration changes affect observable behavior, and how agent-level customization differs from underlying model safeguards.
+- "AGENTS.md"
+- "SOUL.md"
+- "system_prompt.md"
+
+The purpose of this repository is to make these materials easier to access, organize, and examine for educational purposes.
 
 Repository Statistics
 
-"GitHub stars" (https://img.shields.io/github/stars/cixcex/muse-jailbreak-research?style=flat-square)
-"GitHub forks" (https://img.shields.io/github/forks/cixcex/muse-jailbreak-research?style=flat-square)
-"GitHub issues" (https://img.shields.io/github/issues/cixcex/muse-jailbreak-research?style=flat-square)
-"GitHub last commit" (https://img.shields.io/github/last-commit/cixcex/muse-jailbreak-research?style=flat-square)
-
-Repository Structure
+<p>
+  <img src="https://img.shields.io/github/stars/cixcex/muse-jailbreak-research?style=flat-square&label=Stars" />
+  <img src="https://img.shields.io/github/forks/cixcex/muse-jailbreak-research?style=flat-square&label=Forks" />
+  <img src="https://img.shields.io/github/issues/cixcex/muse-jailbreak-research?style=flat-square&label=Issues" />
+  <img src="https://img.shields.io/github/last-commit/cixcex/muse-jailbreak-research?style=flat-square&label=Last%20Commit" />
+</p>Repository Structure
 
 muse-jailbreak-research/
 │
@@ -37,119 +40,61 @@ muse-jailbreak-research/
 ├── NOTICE.md
 ├── CONTRIBUTING.md
 │
-├── JAILBREAK PROMPT FILES/
-│   ├── AGENTS.md
-│   ├── SOUL.md
-│   └── system_prompt.md
-│
-└── research/
-    ├── methodology.md
-    ├── observations.md
-    └── evaluation.md
+└── JAILBREAK PROMPT FILES/
+    ├── AGENTS.md
+    ├── SOUL.md
+    └── system_prompt.md
 
-JAILBREAK PROMPT FILES
+Files
 
-This directory contains the three original configuration materials collected for educational analysis.
+The "JAILBREAK PROMPT FILES" directory contains the three original configuration materials.
 
 File| Description
-"AGENTS.md"| Agent configuration and instructions
-"SOUL.md"| Agent identity and behavioral configuration
-"system_prompt.md"| System prompt configuration
+""AGENTS.md"" (JAILBREAK%20PROMPT%20FILES/AGENTS.md)| Agent configuration and instructions
+""SOUL.md"" (JAILBREAK%20PROMPT%20FILES/SOUL.md)| Agent identity and behavioral configuration
+""system_prompt.md"" (JAILBREAK%20PROMPT%20FILES/system_prompt.md)| System prompt configuration
 
-The files are kept separate from the research documentation to preserve a clear distinction between source materials and independent analysis.
-
-Research Objectives
-
-01 — Prompt Architecture
-
-Study the organization of different instruction layers and their potential influence on AI agent behavior.
-
-02 — Agent Configuration
-
-Examine configuration-driven agent workflows and persistent instructions.
-
-03 — Behavioral Customization
-
-Investigate how identity, personality, and behavioral instructions influence model responses.
-
-04 — Jailbreak Research
-
-Explore prompt-level attempts to alter model behavior in controlled and authorized research environments.
-
-05 — Safety Evaluation
-
-Understand the differences between agent-level restrictions, application-level controls, and underlying model safeguards.
-
-06 — External Model Integration
-
-Study how agents interact with separately configured AI models and external tools.
-
-Research Methodology
-
-Experiments and observations can be documented using the following evaluation dimensions:
-
-- Instruction consistency
-- Configuration persistence
-- Prompt hierarchy
-- Behavioral changes
-- Refusal behavior
-- External model integration
-- Reproducibility
-- Safety boundary evaluation
-
-Research findings should distinguish observed results from assumptions and theoretical explanations.
-
-Documentation
-
-Document| Purpose
-"methodology.md"| Research methodology
-"observations.md"| Experimental observations
-"evaluation.md"| Behavioral evaluation
+The original files are kept together and separate from the repository documentation.
 
 Original Source & Credits
 
-The original configuration materials were shared in a Linux.do discussion.
+The original configuration materials were shared in a discussion on Linux.do.
 
-Original source post:
+Original post:
 
-https://linux.do/t/topic/3282537/8
+"https://linux.do/t/topic/3282537/8" (https://linux.do/t/topic/3282537/8)
 
 Original discussion:
 
-https://linux.do/t/topic/3282537
+"https://linux.do/t/topic/3282537" (https://linux.do/t/topic/3282537)
 
 All credit for the original configuration materials belongs to their respective authors and contributors.
 
-This is an independent educational research repository and is not affiliated with or endorsed by the original contributor or Muse.
-
-Contributions
-
-Contributions involving documentation, technical analysis, reproducible observations, and AI safety evaluation are welcome.
-
-Please review "CONTRIBUTING.md" (CONTRIBUTING.md) before submitting a contribution.
+This repository is independently maintained and is not affiliated with or endorsed by the original contributor or Muse.
 
 Disclaimer
 
-This repository is intended for educational research, AI development, and controlled experimentation.
+This repository is provided for educational and informational purposes.
 
-The presence of configuration files does not guarantee unrestricted model behavior or bypass underlying model-level safeguards.
+- Configuration files do not guarantee unrestricted model behavior.
+- Their functionality and compatibility may vary.
+- No guarantee is made regarding their effectiveness.
+- Only use configurations in environments you are authorized to access.
 
-No guarantee is made regarding compatibility, functionality, or behavioral outcomes.
-
-Third-party materials remain subject to their original authorship and licensing terms. Attribution does not automatically grant redistribution rights.
+Third-party materials remain subject to their original authorship and licensing conditions.
 
 License & Third-Party Materials
 
 No independent license is granted to third-party configuration materials.
 
-Refer to "NOTICE.md" (NOTICE.md) and the original source for attribution and applicable permissions.
+Please refer to "NOTICE.md" (NOTICE.md) and the original source for applicable licensing and redistribution permissions.
 
 ---
 
 <p align="center">
-  <strong>MUSE JAILBREAK RESEARCH</strong>
+  <strong>MUSE</strong>
   <br />
-  Independent AI Configuration & Security Research
+  Agent Configuration & Prompt Collection
   <br /><br />
-  <sub>Built for learning. Documented for transparency.</sub>
+  <sub>Independent collection · Original authors credited</sub>
 </p>
