@@ -34,7 +34,7 @@ Repository Statistics
   <img src="https://img.shields.io/github/last-commit/cixcex/muse-jailbreak-research?style=flat-square&label=Last%20Commit" />
 </p>Repository Structure
 
-muse-jailbreak-research/
+'''muse-jailbreak-research/
 │
 ├── README.md
 ├── NOTICE.md
@@ -43,7 +43,7 @@ muse-jailbreak-research/
 └── JAILBREAK PROMPT FILES/
     ├── AGENTS.md
     ├── SOUL.md
-    └── system_prompt.md
+    └── system_prompt.md'''
 
 Files
 
